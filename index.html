@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription Workshop Python</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page-wrapper">
+        <!-- En-tête -->
+        <header>
+            <div class="header-content">
+                <img src="logo.png" alt="Logo Workshop" class="logo">
+                <h1>Python Masterclass</h1>
+                <p class="subtitle">Rejoignez notre communauté de développeurs</p>
+            </div>
+        </header>
+
+        <!-- Contenu principal -->
+        <main class="main-content">
+            <section class="description-section">
+                <h2>À propos du Workshop</h2>
+                <p>Apprenez les meilleures pratiques en Python avec nos experts. Ce workshop couvre les fondamentaux jusqu'aux concepts avancés.</p>
+                <div class="benefits">
+                    <div class="benefit-item">
+                        <a href="Apprentissage complet.html" class="benefit-link">
+                            <span class="icon">📚</span>
+                            <h3>Apprentissage complet</h3>
+                        </a>
+                    </div>
+                    <div class="benefit-item">
+                        <a href="Communauté active.html" class="benefit-link">
+                            <span class="icon">👥</span>
+                            <h3>Communauté active</h3>
+                        </a>
+                    </div>
+                    <div class="benefit-item">
+                        <a href="Certificat.html" class="benefit-link">
+                            <span class="icon">🎓</span>
+                            <h3>Certificat</h3>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Formulaire d'inscription -->
+            <div class="form-container">
+                <h2>Formulaire d'Inscription</h2>
+                <form id="inscriptionForm" class="inscription-form">
+                    <!-- Identité -->
+                    <fieldset>
+                        <legend>Informations personnelles</legend>
+                        
+                        <div class="form-group">
+                            <label for="firstName">Prénom *</label>
+                            <input type="text" id="firstName" name="firstName" required>
+                            <span class="error-message" id="firstNameError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="lastName">Nom *</label>
+                            <input type="text" id="lastName" name="lastName" required>
+                            <span class="error-message" id="lastNameError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                            <span class="error-message" id="emailError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Téléphone</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+33 6 XX XX XX XX">
+                        </div>
+                    </fieldset>
+
+                    <!-- Atelier -->
+                    <fieldset>
+                        <legend>Choix du Workshop</legend>
+                        
+                        <div class="form-group">
+                            <label for="workshop">Sélectionnez un atelier *</label>
+                            <select id="workshop" name="workshop" required>
+                                <option value="">-- Choisissez --</option>
+                                <option value="python-basics">Python - Fondamentaux</option>
+                                <option value="python-advanced">Python - Avancé</option>
+                                <option value="javascript">JavaScript</option>
+                                <option value="full-stack">Full Stack Web</option>
+                            </select>
+                            <span class="error-message" id="workshopError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="level">Niveau d'expérience *</label>
+                            <div class="radio-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="level" value="beginner" required>
+                                    <span>Débutant</span>
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="level" value="intermediate">
+                                    <span>Intermédiaire</span>
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="level" value="advanced">
+                                    <span>Avancé</span>
+                                </label>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- Accord -->
+                    <fieldset>
+                        <legend>Confirmations</legend>
+                        
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="agreement" required>
+                                <span>J'accepte les conditions d'utilisation</span>
+                            </label>
+                            <span class="error-message" id="agreementError"></span>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="newsletter">
+                                <span>Je souhaite recevoir les actualités</span>
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <!-- Méthodes de paiement -->
+                    <fieldset>
+                        <legend>Méthode de paiement *</legend>
+                        
+                        <div class="form-group">
+                            <p class="payment-note">Sélectionnez votre méthode de paiement préférée</p>
+                            
+                            <div class="payment-options">
+                                <label class="payment-option">
+                                    <input type="radio" name="paymentMethod" value="stripe" required>
+                                    <div class="payment-card-content">
+                                        <i class="bi bi-stripe"></i>
+                                        <div>
+                                            <h4>Stripe</h4>
+                                            <p>Paiement par carte bancaire sécurisé</p>
+                                            <a href="Stripe.html" class="info-link">Plus d'infos →</a>
+                                        </div>
+                                    </div>
+                                </label>
+
+                                <label class="payment-option">
+                                    <input type="radio" name="paymentMethod" value="paypal">
+                                    <div class="payment-card-content">
+                                        <div class="paypal-logo-container">
+                                            <img src="https://www.paypalobjects.com/webstatic/mktg/logo/pp_cc_mark_37x23.jpg" alt="PayPal Logo" class="paypal-logo">
+                                        </div>
+                                        <div>
+                                            <h4>PayPal</h4>
+                                            <p>Paiement sécurisé via PayPal</p>
+                                            <a href="PayPal.html" class="info-link">Plus d'infos →</a>
+                                        </div>
+                                    </div>
+                                </label>
+
+                                <label class="payment-option">
+                                    <input type="radio" name="paymentMethod" value="virement">
+                                    <div class="payment-card-content">
+                                        <span class="payment-icon">🏦</span>
+                                        <div>
+                                            <h4>Virement bancaire</h4>
+                                            <p>Virement SEPA national/international</p>
+                                        </div>
+                                    </div>
+                                </label>
+
+                                <label class="payment-option">
+                                    <input type="radio" name="paymentMethod" value="crypto">
+                                    <div class="payment-card-content">
+                                        <span class="payment-icon">₿</span>
+                                        <div>
+                                            <h4>Cryptomonnaies</h4>
+                                            <p>Bitcoin, Ethereum, Stablecoins</p>
+                                        </div>
+                                    </div>
+                                </label>
+
+                                <label class="payment-option">
+                                    <input type="radio" name="paymentMethod" value="installment">
+                                    <div class="payment-card-content">
+                                        <span class="payment-icon">📅</span>
+                                        <div>
+                                            <h4>Paiement en 3/4 fois</h4>
+                                            <p>Sans frais (par carte bancaire)</p>
+                                        </div>
+                                    </div>
+                                </label>
+
+                                <label class="payment-option">
+                                    <input type="radio" name="paymentMethod" value="company">
+                                    <div class="payment-card-content">
+                                        <span class="payment-icon">🏢</span>
+                                        <div>
+                                            <h4>Facturation d'entreprise</h4>
+                                            <p>Pour les entreprises et organisations</p>
+                                        </div>
+                                    </div>
+                                </label>
+                            </div>
+
+                            <span class="error-message" id="paymentMethodError"></span>
+                        </div>
+
+                        <!-- Options supplémentaires de paiement -->
+                        <div id="stripeDetails" class="payment-details hidden">
+                            <h4>Informations Stripe</h4>
+                            <p>Vous serez redirigé vers la page de paiement sécurisée Stripe pour compléter votre paiement.</p>
+                        </div>
+                            <div class="form-group">
+                                <label for="cardNumber">Numéro de carte</label>
+                                <input type="text" id="cardNumber" placeholder="1234 5678 9012 3456" maxlength="19">
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="cardExpiry">Expiration</label>
+                                    <input type="text" id="cardExpiry" placeholder="MM/AA" maxlength="5">
+                                </div>
+                                <div class="form-group">
+                                    <label for="cardCVC">CVC</label>
+                                    <input type="text" id="cardCVC" placeholder="123" maxlength="4">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="virementsDetails" class="payment-details hidden">
+                            <h4>Informations de virement</h4>
+                            <p class="info-box">
+                                <strong>IBAN :</strong> FR76 XXXX XXXX XXXX XXXX XXXX XXX<br>
+                                <strong>BIC :</strong> XXXXXXXX<br>
+                                <strong>Bénéficiaire :</strong> Python Masterclass<br>
+                                <strong>Objet :</strong> Inscription Workshop [Votre email]
+                            </p>
+                        </div>
+
+                        <div id="companyDetails" class="payment-details hidden">
+                            <h4>Informations de facturation</h4>
+                            <div class="form-group">
+                                <label for="companyName">Nom de l'entreprise</label>
+                                <input type="text" id="companyName" name="companyName">
+                            </div>
+                            <div class="form-group">
+                                <label for="companyEmail">Email professionnel</label>
+                                <input type="email" id="companyEmail" name="companyEmail">
+                            </div>
+                            <div class="form-group">
+                                <label for="companyTVA">Numéro de TVA/SIRET</label>
+                                <input type="text" id="companyTVA" name="companyTVA">
+                            </div>
+                        </div>
+
+                        <!-- Résumé du paiement -->
+                        <div class="payment-summary">
+                            <h4>Résumé du paiement</h4>
+                            <table class="summary-table">
+                                <tr>
+                                    <td>Atelier sélectionné:</td>
+                                    <td id="summaryWorkshop">-</td>
+                                </tr>
+                                <tr>
+                                    <td>Niveau:</td>
+                                    <td id="summaryLevel">-</td>
+                                </tr>
+                                <tr>
+                                    <td>Prix unitaire:</td>
+                                    <td>000 €</td>
+                                </tr>
+                                <tr class="summary-total">
+                                    <td><strong>Total à payer:</strong></td>
+                                    <td><strong>000 €</strong></td>
+                                </tr>
+                            </table>
+                        </div>
+                    </fieldset>
+
+                    <!-- Boutons -->
+                    <div class="form-actions">
+                        <button type="submit" class="btn-primary">S'inscrire</button>
+                        <button type="reset" class="btn-secondary">Réinitialiser</button>
+                    </div>
+
+                    <p class="form-note">* Champs obligatoires</p>
+                </form>
+
+                <!-- Message de succès -->
+                <div id="successMessage" class="success-message hidden">
+                    <h3>Inscription réussie !</h3>
+                    <p>Merci de votre inscription. Un email de confirmation a été envoyé.</p>
+                </div>
+            </div>
+        </main>
+
+        <!-- Pied de page -->
+        <footer>
+            <div class="footer-content">
+                <p>&copy; 2026 Python Masterclass. Tous droits réservés.</p>
+                <div class="footer-links">
+                    <a href="#privacy">Politique de confidentialité</a>
+                    <a href="#terms">Conditions</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paiement avec Stripe - Atelier Python</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="back-link">← Retour</a>
+                <img src="logo.png" alt="Logo Atelier Python" class="logo">
+                <h1>Paiement Sécurisé avec Stripe</h1>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <!-- Section Header Stripe -->
+            <section class="stripe-header-section">
+                <div class="stripe-hero">
+                    <svg class="stripe-logo-large" viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M30 7.5C16.6 7.5 5.9 17.1 5.9 29c0 11.9 10.7 21.5 24.1 21.5 13.4 0 24.1-9.6 24.1-21.5 0-11.9-10.7-21.5-24.1-21.5zm0 40.2c-10.5 0-19-7.6-19-17C11 20.7 19.5 13.1 30 13.1c10.5 0 19 7.6 19 17s-8.5 17-19 17z" fill="#635BFF"/>
+                    </svg>
+                    <h2>Stripe - Votre Partenaire de Paiement</h2>
+                    <p>Stripe est le leader des solutions de paiement pour les entreprises en ligne. Avec une sécurité maximale et une technologie innovante.</p>
+                </div>
+            </section>
+
+            <!-- Section Méthodologie Stripe -->
+            <section class="info-section">
+                <h3>Comment fonctionne Stripe</h3>
+                <div class="stripe-process">
+                    <div class="process-step">
+                        <div class="step-number">1</div>
+                        <h4>Sélection du paiement</h4>
+                        <p>Vous choisissez Stripe comme méthode de paiement</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">2</div>
+                        <h4>Redirection sécurisée</h4>
+                        <p>Vous êtes redirigé vers la plateforme Stripe sécurisée</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">3</div>
+                        <h4>Saisie des données</h4>
+                        <p>Vous entrez vos informations de paiement en toute sécurité</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">4</div>
+                        <h4>Confirmation</h4>
+                        <p>Vous recevez une confirmation immédiate de votre paiement</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section Caractéristiques -->
+            <section class="info-section">
+                <h3>Caractéristiques de Stripe</h3>
+                <div class="stripe-features">
+                    <div class="feature-card">
+                        <div class="feature-icon">🔒</div>
+                        <h4>Sécurité PCI DSS Niveau 1</h4>
+                        <p>Certification de sécurité la plus élevée de l'industrie des paiements</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h4>Traitement Instantané</h4>
+                        <p>Les paiements sont traités en quelques secondes</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">💳</div>
+                        <h4>Tous les Moyens de Paiement</h4>
+                        <p>Cartes de crédit, portefeuilles numériques, virements bancaires</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🌍</div>
+                        <h4>Couverture Mondiale</h4>
+                        <p>Accepte les paiements de plus de 195 pays</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📊</div>
+                        <h4>Tableau de Bord Analytics</h4>
+                        <p>Suivi complet de vos transactions et statistiques</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🛡️</div>
+                        <h4>Protection Anti-Fraude</h4>
+                        <p>Technologies avancées de détection de fraude en temps réel</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section Moyens de Paiement -->
+            <section class="info-section">
+                <h3>Moyens de Paiement Acceptés</h3>
+                <div class="payment-methods-grid">
+                    <div class="payment-method-card">
+                        <div class="method-icon">💳</div>
+                        <h4>Cartes Bancaires</h4>
+                        <p>Visa, Mastercard, American Express, Discover</p>
+                    </div>
+                    <div class="payment-method-card">
+                        <div class="method-icon">📱</div>
+                        <h4>Portefeuilles Numériques</h4>
+                        <p>Apple Pay, Google Pay, iDEAL, SEPA</p>
+                    </div>
+                    <div class="payment-method-card">
+                        <div class="method-icon">🏦</div>
+                        <h4>Virements Bancaires</h4>
+                        <p>Transferts bancaires directs et SEPA Instant</p>
+                    </div>
+                    <div class="payment-method-card">
+                        <div class="method-icon">🔄</div>
+                        <h4>Paiements Récurrents</h4>
+                        <p>Abonnements et paiements mensuels automatiques</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section Statistiques -->
+            <section class="info-section">
+                <h3>Stripe en Chiffres</h3>
+                <div class="stats-grid">
+                    <div class="stat-box">
+                        <h4>100+ Milliards $</h4>
+                        <p>Flux de paiement annuel</p>
+                    </div>
+                    <div class="stat-box">
+                        <h4>300K+ Entreprises</h4>
+                        <p>Clients actifs dans le monde</p>
+                    </div>
+                    <div class="stat-box">
+                        <h4>195 Pays</h4>
+                        <p>Couverture géographique mondiale</p>
+                    </div>
+                    <div class="stat-box">
+                        <h4>99.99%</h4>
+                        <p>Disponibilité du service</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section FAQ -->
+            <section class="faq-section">
+                <h3>Questions Fréquemment Posées</h3>
+                <div class="faq-items">
+                    <div class="faq-item">
+                        <h4>Comment mes données de paiement sont-elles sécurisées ?</h4>
+                        <p>Stripe utilise le chiffrement SSL/TLS et la certification PCI DSS Niveau 1, la norme de sécurité la plus élevée de l'industrie. Toutes les données sensibles sont chiffrées et stockées de manière sécurisée.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Quels délais pour le remboursement ?</h4>
+                        <p>Les remboursements sont traités sous 5 à 10 jours ouvrables, selon votre banque. Vous recevrez une notification immédiate de la demande de remboursement.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Y a-t-il des frais supplémentaires ?</h4>
+                        <p>Non. Le prix que vous voyez inclut tous les frais. Stripe ne prélève pas de frais cachés. Tous les frais de transaction sont inclus dans le montant final.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Puis-je utiliser plusieurs cartes ?</h4>
+                        <p>Oui, vous pouvez ajouter et gérer plusieurs cartes dans Stripe. Vous pouvez facilement basculer entre vos différents moyens de paiement lors du checkout.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Que faire en cas de paiement refusé ?</h4>
+                        <p>Si votre paiement est refusé, vérifiez les informations de votre carte (numéro, date d'expiration, CVV) et réessayez. Contattez votre banque si le problème persiste.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Puis-je payer en plusieurs fois ?</h4>
+                        <p>Oui, Stripe propose des options de paiement en 3 ou 4 fois sans frais pour certains paiements. Cette option s'affiche si vous êtes éligible.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section Support -->
+            <section class="support-section">
+                <h3>Besoin d'Aide ?</h3>
+                <div class="support-grid">
+                    <div class="support-card">
+                        <h4>Documentation Stripe</h4>
+                        <p>Consultez la documentation complète de Stripe pour comprendre tous les détails techniques.</p>
+                        <a href="https://stripe.com/docs" target="_blank" class="btn-secondary">Lire la doc</a>
+                    </div>
+                    <div class="support-card">
+                        <h4>Support Client</h4>
+                        <p>L'équipe support de Stripe est disponible 24/7 pour répondre à vos questions.</p>
+                        <a href="https://support.stripe.com" target="_blank" class="btn-secondary">Contacter le support</a>
+                    </div>
+                    <div class="support-card">
+                        <h4>Retour au Formulaire</h4>
+                        <p>Retournez au formulaire d'inscription pour sélectionner Stripe comme méthode de paiement.</p>
+                        <a href="index.html" class="btn-secondary">Retour</a>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Atelier Python Professionnel. Tous droits réservés. | Paiements sécurisés avec Stripe</p>
+        </div>
+    </footer>
+</body>
+</html>
